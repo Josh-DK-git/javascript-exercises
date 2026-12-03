@@ -41,36 +41,41 @@ let arr = [1, -2, 3, 4, -9, 6];
 let tempStore=new Array();
 let tempStore2=new Array();
 let switch1=new Array();
-let y=0;							//	  		0	1	   2	    3		   4		   5
-for(let i=0;i<arr.length;i++)//                     01    012     0123       01234       012345
-{									//cell 0  -[0,[0,1],[0,1,2],[0,1,2,3],[0,1,2,3,4],[0,1,2,3,4,5]]
-	//console.log("loop1");							cell[0][1][1]=1
-	for(let a=0;;a++)
-	{
-		//console.log("loop2");
-		if(a==0)
+let y=0;
+function getMaxSubSum(input)
+{
+								//	  		0	1	   2	    3		   4		   5
+	for(let i=0;i<input.length;i++)//                     01    012     0123       01234       012345
+	{									//cell 0  -[0,[0,1],[0,1,2],[0,1,2,3],[0,1,2,3,4],[0,1,2,3,4,5]]
+		//console.log("loop1");							cell[0][1][1]=1
+		let pos=0;
+		for(let a=i;;a++)
 		{
-			//stores the first number of each cell 1 -2 3 4 - 6
-			tempStore[i]=[arr[i]];
-		}
-		else if(arr[a]!==undefined)//checks to see if the array still has cells
-		{
-			tempStore[i][a]=[];
-			//t b1=0;
-			for(let b=a;b<arr.length;b++)//loops through the cell each time begining on the next cell in arr
+			if(a==i)
 			{
-				console.log(arr[b]);
-				//tempStore[i][a][b1]=arr[b];
-				//b1++;
-				tempStore[i][a].push(arr[b]);
+				//stores the first number of each cell 1 -2 3 4 - 6
+				tempStore[i]=[input[i]];
+				pos++;
 			}
-		}
-		else
-		{
-			break;
-		}
-	}	
+			else if(arr[a]!==undefined)//checks to see if the array still has cells
+			{
+				tempStore[i][pos]=[];
+				for(let b=a;b<input.length;b++)//loops through the cell each time begining on the next cell in arr
+				{
+					tempStore[i][pos].push(input[b]);
+				}
+				pos++;
+			}
+			else
+			{
+				break;
+			}
+		}	
+	}
+
+	
 }
+getMaxSubSum(arr);
 /*
 Visual Debugging
 
