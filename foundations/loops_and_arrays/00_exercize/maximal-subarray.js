@@ -41,8 +41,31 @@ let arr = [1, -2, 3, 4, -9, 6];
 let tempStore=new Array();
 let tempStore2=new Array();
 let switch1=new Array();
-							//			  0	 1		2		3		4			5
+let y=0;							//			  0	 1		2		3		4			5
 for(let i=0;i<arr.length;i++)//cell 0  -[0,[0,1],[0,1,2],[0,1,2,3],[0,1,2,3,4],[0,1,2,3,4,5]]
 {
-	
+	//console.log("loop1");
+	for(let a=0;;a++)
+	{
+		//console.log("loop2");
+		if(a==0)
+		{
+			//stores the first number of each cell 1 -2 3 4 - 6
+			tempStore[i]=[arr[i]];
+		}
+		else if(arr[a]!==undefined)//checks to see if the array still has cells
+		{
+			for(let b=a;b<arr.length;b++)//loops through the cell each time begining on the next cell in arr
+			{
+			
+				console.log(arr[b]);
+				tempStore[i][a]=[arr[b]];
+			}
+		}
+		else
+		{
+			break;
+		}
+	}	
 }
+console.log(tempStore);
