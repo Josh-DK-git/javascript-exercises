@@ -35,9 +35,26 @@ and compare to see which is the largest
 
 */
 let tempStore=new Array();
-
-for(let i=0;;i++)
+let switch1=false;
+for(let i=0;arr.length;i++)
 {
-	tempStore[i]=arr;
-	
+	for(let a=0;;a++)
+	{
+		if(switch1!=true)
+		{
+			if(arr[a]!=undefined)
+			{
+				tempStore[a]=arr[a];
+				console.log(arr[a]);
+			}
+			else
+			{
+				switch1=true;
+				break;
+			}
+		}
+			
+	}
+	console.log("Outerloop");	
 }
+console.log(tempStore);
