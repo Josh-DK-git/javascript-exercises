@@ -73,7 +73,35 @@ function getMaxSubSum(input)
 		}	
 	}
 
-	
+	//tempStore[a][b][c]
+/*
+	[1,[1,2],[1,2,3],[1,2,3,4]],
+	[2,[2,3],[2,3,4]],
+	[3,[3,4]],
+	[4]
+	//Multiples are stored the 2nd cell [0][1][sums to get] [0][2][sums to get]
+										[1][1][sums to get] [1][2][sums to get]
+*/
+	let sum=0;
+	let sum1=0;
+	let c=0;
+	let sumArray=new Array();
+	console.log(tempStore[1][0]);
+	//let arr = [1, -2, 3, 4, -9, 6];
+	for(let i=0;i<tempStore.length;i++)//4 cells
+	{
+		sum=tempStore[i][0];
+		for(let i2=0;i2<tempStore[i].length;i2++)
+		{
+			for(let i3=0;i3<tempStore[i][i2].length;i3++)
+			{
+				sum1=tempStore[i][i2][i3]+sum1;		
+				
+			}
+			console.log(sum1);
+		}
+	}
+	console.log("The highest sum is: "+sum);
 }
 getMaxSubSum(arr);
 /*
@@ -90,4 +118,4 @@ Visual Debugging
   [ 6, [ 6 ], [ 6 ], [ 6 ], [ 6 ], [ 6 ] ]
 ]*/
 
-console.log(tempStore);
+
