@@ -25,6 +25,8 @@ let arr = [1, -2, 3, 4, -9, 6];
 	[4][5]
 [5]
 
+[0,1,2,3,4,5]
+
 56 possible answers
 
 So the approach is a main loop
@@ -37,33 +39,5 @@ and compare to see which is the largest
 let tempStore=new Array();
 let tempStore2=new Array();
 let switch1=new Array();
-for(let i=0;arr.length;i++)
-{
-	switch1[i]=false;
-	for(let a=0;;a++)
-	{
-		console.log(arr[a]);
-		if(switch1[i]!=true)
-		{
-			if(arr[a]!==undefined)
-			{
-				tempStore[a]=arr[a];			
-				for(let i2=0;i2<arr[a].length;a++)
-				{
-					tempStore[a][i2]=arr[i2]
-				}
-				console.log(tempStore);
-			}
-			else
-			{
-				switch1[i]=true;
-				break;
-			}
-		}
-		else
-		{
-			break;
-		}
-	}	
-}
+
 console.log(tempStore);
