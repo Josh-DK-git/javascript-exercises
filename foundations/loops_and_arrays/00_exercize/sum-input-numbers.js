@@ -18,13 +18,20 @@ let input=()=>
 			{
 				//alert(typeof tempArray[i]);
 			}
+			
 		}
 		catch(err)
 		{
 			break;
 		}
 	}
-	return tempArray;
+	let sum=0;
+	for(let array of tempArray)
+	{
+		sum+=array;
+	}
+	return sum;
+	
 }
 
 console.log(input());
