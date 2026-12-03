@@ -1,8 +1,7 @@
-let arr = [1, -2, 3, 4, -9, 6];
 
 //I understand what maximul subarray is
 /*
-
+[0,[[0,1],[0,1,2],[0,1,2,3],[0,1,2,3,4],[0,1,2,3,4,5]]]
 [0] 
 	[0][1]
 	[0][1][2]
@@ -36,8 +35,14 @@ Store the values of all the arrays making arrays for each of the items
 and compare to see which is the largest
 
 */
+
+let arr = [1, -2, 3, 4, -9, 6];
+
 let tempStore=new Array();
 let tempStore2=new Array();
 let switch1=new Array();
-
-console.log(tempStore);
+							//			  0	 1		2		3		4			5
+for(let i=0;i<arr.length;i++)//cell 0  -[0,[0,1],[0,1,2],[0,1,2,3],[0,1,2,3,4],[0,1,2,3,4,5]]
+{
+	
+}
