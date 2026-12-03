@@ -6,17 +6,17 @@ let input=()=>
 		let tempInput=prompt("Hello please enter a number");
 		try
 		{
-			tempArray[i]=parseInt(tempInput);
+			tempArray[i]=parseInt(tempInput,10);
 			console.log(typeof tempArray[i]);
-			
-			if(typeof tempArray[i] === NaN)
+			if(tempArray[i] !== tempArray[i])
 			{
 			
+				tempArray.pop();
 				break;
 			}
 			else
 			{
-				alert(type of tempArray[i]);
+				//alert(typeof tempArray[i]);
 			}
 		}
 		catch(err)
