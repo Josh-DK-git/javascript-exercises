@@ -1,10 +1,30 @@
-
-let input=new Array();
-let i=0;
-for(array of input)
+let input=()=>
 {
-	input[i]=prompt("Hello");
-	i++;
-	console.log(i);
+	let tempArray=new Array()
+	for(let i=0;;i++)
+	{
+		let tempInput=prompt("Hello please enter a number");
+		try
+		{
+			tempArray[i]=parseInt(tempInput);
+			console.log(typeof tempArray[i]);
+			
+			if(typeof tempArray[i] === NaN)
+			{
+			
+				break;
+			}
+			else
+			{
+				alert(type of tempArray[i]);
+			}
+		}
+		catch(err)
+		{
+			break;
+		}
+	}
+	return tempArray;
 }
 
+console.log(input());
