@@ -36,7 +36,7 @@ and compare to see which is the largest
 
 */
 
-let arr = [1, -2, 10, -9, 5, 6];
+let arr = [14, 13, 10, -9, 5, 6];
 
 let tempStore=new Array();
 let tempStore2=new Array();
@@ -87,16 +87,26 @@ function getMaxSubSum(input)
 	let highestVal=0;
 	let c=0;
 	let sumArray=new Array();
+	let sumArray1=new Array();
+	let arraySwi=false;
+	let c1=0;
 	//console.log(tempStore[1][0]);
 	//let arr = [1, -2, 3, 4, -9, 6];
-	console.log(tempStore);
+//	console.log(tempStore);
 	for(let i=0;i<tempStore.length;i++)//4 cells
 	{
 		
 		for(let i2=0;i2<tempStore[i].length;i2++)
 		{
+			if(arraySwi==true && i2==tempStore[i].length-1 && i2==0)
+			{
+				sumArray1[c1]=sumArray[c]+tempStore[i][i2];
+				c1++;
+				console.log(sumArray[c]+tempStore[i][i2]);
+			}
 			if(i2!==0)
 			{
+				arraySwi=false;
 				for(let i3=0;i3<tempStore[i][i2].length;i3++)
 				{
 					if(i3==0)
@@ -104,32 +114,39 @@ function getMaxSubSum(input)
 						sumArray[c]=tempStore[i][i2][i3];
 						//console.log("Array "+c);
 						//console.log("Value if "+tempStore[i][i2][i3]);
-						console.log(sumArray[c]);
+						//console.log(sumArray[c]);
 						//c++;
 					}
 					else
 					{
-						console.log(sumArray[c]);
+						//console.log(sumArray[c]);
 						//console.log("Value else "+tempStore[i][i2][i3]);
 						//console.log(tempStore[i][i2][i3]);
+						sumArray[c]+=tempStore[i][i2][i3];
 					}
 					if(i3==tempStore[i][i2].length-1)
 					{
 						c++;
+						arraySwi=true;
+						//console.log(arraySwi);
 					}
 				}
 				//console.log("Sum of loop "+c+" :  "+sumArray[c]);
-				if(sumArray[c]>sum1)
-				{
-					sum1=sumArray[c];
-					//onsole.log(sum1);
-				}
 			}
-			else if(sum1<tempStore[i][i2])
+			else if(tempStore[i][i2]>sum)
 			{
-				sum1=tempStore[i][i2];
+				sum=tempStore[i][i2];
+				//console.log(sum);
 			}
-			
+						
+		}
+	}
+	for(let sums of sumArray)
+	{
+		if(sums>sum1)
+		{
+			sum1=sums
+			//console.log(sum1);
 		}
 	}
 	if(sum1>sum)
@@ -141,6 +158,8 @@ function getMaxSubSum(input)
 		highestVal=sum;
 	}
 	//console.log(highestVal);
+	//console.log(sumArray[0][0]);
+	//console.log(sumArray);
 }
 getMaxSubSum(arr);
 /*
