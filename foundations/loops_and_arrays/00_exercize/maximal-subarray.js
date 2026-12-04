@@ -157,34 +157,37 @@ function getMaxSubSum(input)
 		if(sums>sum1)
 		{
 			sum1=sums
-			//console.log(sum1);
+			console.log(sum1);
 		}
 	}
 	if(sum1>sum)
 	{
 		highestVal=sum1;
+		console.log(highestVal);
 	}
 	else
 	{
 		highestVal=sum;
+		console.log(highestVal);
 	}
 	for(let last of sumArray1)
 	{
 		if(highestVal<last)
 		{
 			highestVal=last;
+			console.log(highestVal);
 		}
 	}
-	console.log(arr);
+	console.log(input);
 	console.log(tempStore);
 	//console.log(sumArray[0][0]);
 	//console.log(sumArray[5]+" END");
 	//console.log(tempStore);
 }
 getMaxSubSum(arr);
-/*
+let arr1=[-1, 2, 3, -9];
 console.log("Test 1 : Expecing 5")
-getMaxSubSum([-1, 2, 3, -9])// == 5 (the sum of highlighted items)
+getMaxSubSum(arr1)// == 5 (the sum of highlighted items)
 console.log("Test 2 : Expecing 6")
 getMaxSubSum([2, -1, 2, 3, -9])// == 6
 console.log("Test 3 : Expecing 11")
