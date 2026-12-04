@@ -172,14 +172,42 @@ function getMaxSubSum(input)
 			highestVal=last;
 		}
 	}
-	console.log(highestVal);
+	console.log(tempStore);
 	//console.log(sumArray[0][0]);
 	//console.log(sumArray[5]+" END");
 	//console.log(tempStore);
 }
 getMaxSubSum(arr);
 /*
+console.log("Test 1 : Expecing 5")
+getMaxSubSum([-1, 2, 3, -9])// == 5 (the sum of highlighted items)
+console.log("Test 2 : Expecing 6")
+getMaxSubSum([2, -1, 2, 3, -9])// == 6
+console.log("Test 3 : Expecing 11")
+getMaxSubSum([-1, 2, 3, -9, 11])// == 11
+console.log("Test 4 : Expecing 3")
+getMaxSubSum([-2, -1, 1, 2])// == 3
+console.log("Test 5 : Expecing 100")
+getMaxSubSum([100, -9, 2, -3, 5]) //== 100
+console.log("Test 6 : Expecing 6")
+getMaxSubSum([1, 2, 3]) //== 6 (take all)
+/*
 Visual Debugging
+
+Test 1 : Expecing 5
+3
+Test 2 : Expecing 6
+3
+Test 3 : Expecing 11
+16
+Test 4 : Expecing 3
+13
+Test 5 : Expecing 100
+100
+Test 6 : Expecing 6
+6
+
+
 
 val 1 in first cell is [0][0]
 val 2 in second cell is [0][1][0]
