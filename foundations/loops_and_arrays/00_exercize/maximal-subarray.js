@@ -40,6 +40,7 @@ let arr = [14, 13, 10, -9, 5, 6];
 
 let tempStore=new Array();
 let tempStore2=new Array();
+let tempStore3=new Array();
 let switch1=new Array();
 let y=0;
 function getMaxSubSum(input)
@@ -142,9 +143,11 @@ function getMaxSubSum(input)
 						
 		}
 	}
+	let array=new Array();
 	for(let i=0;i<tempStore.length;i++)
 	{
 		sumArray1[i]=sumArray[i]+tempStore[i][0];
+	
 		//console.log(sumArray1[i]);
 		//console.log(sumArray[i]+" "+tempStore[i][0]);
 	}
@@ -172,6 +175,7 @@ function getMaxSubSum(input)
 			highestVal=last;
 		}
 	}
+	console.log(arr);
 	console.log(tempStore);
 	//console.log(sumArray[0][0]);
 	//console.log(sumArray[5]+" END");
