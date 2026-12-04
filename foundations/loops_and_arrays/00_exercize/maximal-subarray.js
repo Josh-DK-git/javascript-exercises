@@ -101,12 +101,13 @@ function getMaxSubSum(input)
 					if(i3==0)
 					{
 						sumArray[c]=tempStore[i][i2][i3];
-						console.log(sumArray[c]);
+						console.log("Array "+c);
 						c++;
 					}
 					else
 					{
 						sumArray[c]=sumArray[c]+tempStore[i][i2][i3];
+						console.log(tempStore[i][i2][i3]);
 						//console.log(tempStore[i][i2][i3]);
 					}
 				}
@@ -114,7 +115,7 @@ function getMaxSubSum(input)
 				if(sumArray[c]>sum1)
 				{
 					sum1=sumArray[c];
-					console.log(sum1);
+					//onsole.log(sum1);
 				}
 			}
 			else if(sum1<tempStore[i][i2])
