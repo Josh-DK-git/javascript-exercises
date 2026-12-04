@@ -1,6 +1,6 @@
 function unique(arr) 
 {
-	return arr.filter((val)=>{return (val == "Hare" || val == "Krishna")})
+	return arr.filter((val)=>{return (val != "Hare" && val != "Krishna")})
 }
 
 let strings = ["Hare", "Krishna", "Hare", "Krishna",
