@@ -36,7 +36,7 @@ and compare to see which is the largest
 
 */
 
-let arr = [1, -2, 3, 4, -9, 6];
+let arr = [1, -2, 10, 10, 10, 6];
 
 let tempStore=new Array();
 let tempStore2=new Array();
@@ -84,6 +84,7 @@ function getMaxSubSum(input)
 */
 	let sum=0;
 	let sum1=0;
+	let highestVal=0;
 	let c=0;
 	let sumArray=new Array();
 	//console.log(tempStore[1][0]);
@@ -97,16 +98,19 @@ function getMaxSubSum(input)
 			{
 				for(let i3=0;i3<tempStore[i][i2].length;i3++)
 				{
-					if(i2!==0)
-					{				
-						sum1=tempStore[i][i2][i3]+sum1;	
-						//console.log(tempStore[i][i2][i3]+" ");	
+					if(i3==0)
+					{
+						sumArray[c]=tempStore[i][i2][i3];
+						c++;
 					}
 					else
 					{
-						sum1=tempStore[i][i2]+sum1;
-						//console.log(tempStore[i][i2]);
-					}	
+						sumArray[c]=sumArray[c]+tempStore[i][i2][i3];
+					}
+				}
+				if(sumArray[c]>sum1)
+				{
+					sum1=sumArray[c];
 				}
 			}
 			else if(sum<tempStore[i][i2])
@@ -116,7 +120,15 @@ function getMaxSubSum(input)
 			
 		}
 	}
-	console.log(sum);
+	if(sum1>sum)
+	{
+		highestVal=sum1;
+	}
+	else
+	{
+		highestVal=sum;
+	}
+	console.log(highestVal);
 }
 getMaxSubSum(arr);
 /*
