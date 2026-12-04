@@ -86,26 +86,53 @@ function getMaxSubSum(input)
 	let sum1=0;
 	let c=0;
 	let sumArray=new Array();
-	console.log(tempStore[1][0]);
+	//console.log(tempStore[1][0]);
 	//let arr = [1, -2, 3, 4, -9, 6];
 	for(let i=0;i<tempStore.length;i++)//4 cells
 	{
-		sum=tempStore[i][0];
+		
 		for(let i2=0;i2<tempStore[i].length;i2++)
 		{
-			for(let i3=0;i3<tempStore[i][i2].length;i3++)
+			if(i2!==0)
 			{
-				sum1=tempStore[i][i2][i3]+sum1;		
-				
+				for(let i3=0;i3<tempStore[i][i2].length;i3++)
+				{
+					if(i2!==0)
+					{				
+						sum1=tempStore[i][i2][i3]+sum1;	
+						//console.log(tempStore[i][i2][i3]+" ");	
+					}
+					else
+					{
+						sum1=tempStore[i][i2]+sum1;
+						//console.log(tempStore[i][i2]);
+					}	
+				}
 			}
-			console.log(sum1);
+			else if(sum<tempStore[i][i2])
+			{
+				sum=tempStore[i][i2]
+			}
+			
 		}
 	}
-	console.log("The highest sum is: "+sum);
+	console.log(sum);
 }
 getMaxSubSum(arr);
 /*
 Visual Debugging
+
+
+[
+  [1,[ -2, 3, 4, -9, 6 ],[ 3, 4, -9, 6 ],[ 4, -9, 6 ],[ -9, 6 ],[ 6 ]],
+  [ -2, [ 3, 4, -9, 6 ], [ 4, -9, 6 ], [ -9, 6 ], [ 6 ] ],
+  [ 3, [ 4, -9, 6 ], [ -9, 6 ], [ 6 ] ],
+  [ 4, [ -9, 6 ], [ 6 ] ],
+  [ -9, [ 6 ] ],
+  [ 6 ]
+]
+
+
 
 [1, -2, 3, 4, -9, 6];
 
