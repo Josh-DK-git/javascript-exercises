@@ -89,7 +89,8 @@ function getMaxSubSum(input)
 	let sumArray=new Array();
 	let sumArray1=new Array();
 	let arraySwi=false;
-	let c1=0;
+	let c1=new Array();
+	let c11=0;
 	//console.log(tempStore[1][0]);
 	//let arr = [1, -2, 3, 4, -9, 6];
 //	console.log(tempStore);
@@ -98,15 +99,9 @@ function getMaxSubSum(input)
 		
 		for(let i2=0;i2<tempStore[i].length;i2++)
 		{
-			if(arraySwi==true && i2==tempStore[i].length-1 && i2==0)
-			{
-				sumArray1[c1]=sumArray[c]+tempStore[i][i2];
-				c1++;
-				console.log(sumArray[c]+tempStore[i][i2]);
-			}
+			
 			if(i2!==0)
 			{
-				arraySwi=false;
 				for(let i3=0;i3<tempStore[i][i2].length;i3++)
 				{
 					if(i3==0)
@@ -116,6 +111,7 @@ function getMaxSubSum(input)
 						//console.log("Value if "+tempStore[i][i2][i3]);
 						//console.log(sumArray[c]);
 						//c++;
+						arraySwi=true;
 					}
 					else
 					{
@@ -127,7 +123,6 @@ function getMaxSubSum(input)
 					if(i3==tempStore[i][i2].length-1)
 					{
 						c++;
-						arraySwi=true;
 						//console.log(arraySwi);
 					}
 				}
@@ -138,9 +133,22 @@ function getMaxSubSum(input)
 				sum=tempStore[i][i2];
 				//console.log(sum);
 			}
+			if(arraySwi==true && i2==0)
+			{
+				c1[c11]=c;
+				//console.log(c1[c11]);
+				c11++;
+			}
 						
 		}
 	}
+	for(let i=0;i<tempStore.length;i++)
+	{
+		sumArray1[i]=sumArray[i]+tempStore[i][0];
+		//console.log(sumArray1[i]);
+		//console.log(sumArray[i]+" "+tempStore[i][0]);
+	}
+	
 	for(let sums of sumArray)
 	{
 		if(sums>sum1)
@@ -157,9 +165,17 @@ function getMaxSubSum(input)
 	{
 		highestVal=sum;
 	}
-	//console.log(highestVal);
+	for(let last of sumArray1)
+	{
+		if(highestVal<last)
+		{
+			highestVal=last;
+		}
+	}
+	console.log(highestVal);
 	//console.log(sumArray[0][0]);
-	//console.log(sumArray);
+	//console.log(sumArray[5]+" END");
+	//console.log(tempStore);
 }
 getMaxSubSum(arr);
 /*
