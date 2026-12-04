@@ -89,6 +89,7 @@ function getMaxSubSum(input)
 	let sumArray=new Array();
 	//console.log(tempStore[1][0]);
 	//let arr = [1, -2, 3, 4, -9, 6];
+	console.log(tempStore);
 	for(let i=0;i<tempStore.length;i++)//4 cells
 	{
 		
@@ -101,17 +102,18 @@ function getMaxSubSum(input)
 					if(i3==0)
 					{
 						sumArray[c]=tempStore[i][i2][i3];
-						console.log("Array "+c);
+						//console.log("Array "+c);
+						//console.log("Value if "+tempStore[i][i2][i3]);
 						c++;
 					}
 					else
 					{
 						sumArray[c]=sumArray[c]+tempStore[i][i2][i3];
-						console.log(tempStore[i][i2][i3]);
+						//console.log("Value else "+tempStore[i][i2][i3]);
 						//console.log(tempStore[i][i2][i3]);
 					}
 				}
-				//console.log(sumArray[c]+" "+sum1);
+				console.log("Sum of loop "+c+" :  "+sumArray[c]);
 				if(sumArray[c]>sum1)
 				{
 					sum1=sumArray[c];
@@ -139,7 +141,9 @@ getMaxSubSum(arr);
 /*
 Visual Debugging
 
-
+val 1 in first cell is [0][0]
+val 2 in second cell is [0][1][0]
+val 3 [1][1][0]
 [
   [1,[ -2, 3, 4, -9, 6 ],[ 3, 4, -9, 6 ],[ 4, -9, 6 ],[ -9, 6 ],[ 6 ]],
   [ -2, [ 3, 4, -9, 6 ], [ 4, -9, 6 ], [ -9, 6 ], [ 6 ] ],
@@ -152,6 +156,7 @@ Visual Debugging
 
 
 [1, -2, 3, 4, -9, 6];
+val 1 in first cell is val[0][0]
 
 [
   [ 1, [ 6 ], [ 6 ], [ 6 ], [ 6 ], [ 6 ] ],
