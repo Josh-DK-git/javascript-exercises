@@ -8,6 +8,6 @@ function filterRange(input,a,b)//1,4
 
 let filtered = filterRange(arr, 1, 4);
 
-console.log( filtered ); // 3,1 (matching values)
+console.log(filtered); // 3,1 (matching values)
 
 console.log( arr )
