@@ -1,6 +1,20 @@
 const findTheOldest = function(obj) 
 {
-	return 	obj.reduce((a.yearOfBirth,b.yearOfBirth)=>a.yearOfBirth+b.yearOfBirth);
+	return obj.reduce((a,b)=>
+	{
+		const current=()=>{if(!a.yearOfDeath){return new Date().getFullYear()}else a.yearOfDeath-a.yearofBirth;};
+		const next=()=>{if(!b.yearofDeath){return new Date().getFullYear()}else b.yearOfDeath-b.yearOfBirth;};
+		console.log("frrrrrrrrrrrr");
+		console.log(next());
+		if(current-next<0)
+		{
+			return next;
+		}
+		else
+		{
+			return current;
+		}
+	});
 }
 
 let people=
@@ -22,7 +36,7 @@ let people=
 	}
 ]
 
-console.log(findTheOldest(people));
+//console.log(findTheOldest(people));
 //yearOfBirth yearOfDeath
 
 // Do not edit below this line
