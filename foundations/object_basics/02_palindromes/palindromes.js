@@ -1,16 +1,17 @@
-let data="hello";
+let data="ollllo ollllo";
 const palindromes = function (string)
 {
 	let array=string.split("");
-	let reversed=new Array();
-	let c=0;
+	let reversed=new String();
 	for(let i=array.length-1;i>=0;i--)
 	{
-		reversed[c]=array[i];
-		c++;
+		reversed+=array[i];
 	}
-	return reversed;
+	if(string==reversed)
+		return true;
+	else
+		return false;
 };
-console.log(palindromes(data));
+//console.log(palindromes(data));
 // Do not edit below this line
 module.exports = palindromes;
