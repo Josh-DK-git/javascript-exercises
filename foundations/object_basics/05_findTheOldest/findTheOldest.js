@@ -2,17 +2,33 @@ const findTheOldest = function(obj)
 {
 	return obj.reduce((a,b)=>
 	{
-		const current=()=>{if(!a.yearOfDeath){return new Date().getFullYear()}else a.yearOfDeath-a.yearofBirth;};
-		const next=()=>{if(!b.yearofDeath){return new Date().getFullYear()}else b.yearOfDeath-b.yearOfBirth;};
-		console.log("frrrrrrrrrrrr");
-		console.log(next());
-		if(current-next<0)
+		const current=()=>
 		{
-			return next;
+			if(!a.yearOfDeath)	
+			{
+				let death=new Date().getFullYear();
+				let age=death-a.yearOfBirth;
+				return age;
+			}
+			else return (a.yearOfDeath-a.yearOfBirth);
+		};
+		const next=()=>
+		{
+			if(!b.yearOfDeath)
+			{
+				let death=new Date().getFullYear();
+				let age=death-b.yearOfBirth;
+				return age;
+			}
+			else return (b.yearOfDeath-b.yearOfBirth);
+		};
+		if(current()<next())
+		{
+			return b;
 		}
 		else
 		{
-			return current;
+			return a;
 		}
 	});
 }
@@ -21,23 +37,27 @@ let people=
 [
 	{
 		name:"Joshua",
-		yearOfBirth:1995,
-		yearOfDeath:2050
+		yearOfBirth:2000,
+		
 	},
 	{
-		name:"Poes",
-		yearOfBirth:1980,
-		yearOfDeath:2043
+		name:"Daniel",
+		yearOfBirth:2015,
+		yearOfDeath:2020
 	},
 	{
-		name:"Poes se wife",
-		yearOfBirth:1975,
-		yearOfDeath:2049
+		name:"Danie",
+		yearOfBirth:2001,
+		yearOfDeath:2021
+	},
+	{
+		name:"Trever",
+		yearOfBirth:1990
 	}
 ]
-
-//console.log(findTheOldest(people));
+//findTheOldest(people);
+//findTheOldest(people);
 //yearOfBirth yearOfDeath
-
+//console.log(findTheOldest(people));
 // Do not edit below this line
 module.exports = findTheOldest;
