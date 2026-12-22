@@ -12,10 +12,10 @@
 let firstName="Carlos";
 let lastName="Stevenson";
 let birthYear=1947;
-let year=1965;
-let greeting="Hello! My name is"+${firstName.concat(" "+lastName)}+" and I am "+${year-birthYear}+" years old";
-let age =year-birthYear;
-
+let thisYear=1965;
+let greeting=`Hello! My name is ${firstName} ${lastName} and I am ${thisYear-birthYear} years old.`;
+let age =thisYear-birthYear;
+let fullName=firstName.concat(" "+lastName);
 // Do not change this
 module.exports = {
   firstName: typeof firstName === 'undefined' ? undefined : firstName,
@@ -26,3 +26,4 @@ module.exports = {
   fullName: typeof fullName === 'undefined' ? undefined : fullName,
   age: typeof age === 'undefined' ? undefined : age
 }
+//Edited
