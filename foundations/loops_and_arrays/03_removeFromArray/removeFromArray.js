@@ -17,11 +17,13 @@ const removeFromArray = function()
 	let remove=new Array();
 	//console.log(baseArray);
 	//console.log(array+" array");
-	if(arguments.length>0)
+	//console.log(arguments.length);
+	if(arguments.length>1)
 	{
 		baseArray.shift();
 		//console.log(baseArray);
 	}
+	//console.log(baseArray.length);
 	if(baseArray.length>1)
 	{
 		//console.log("Testing");
@@ -33,9 +35,11 @@ const removeFromArray = function()
 	else
 	{
 		//baseArray
+		//console.log(array);
+		return array;
 	}
 	//return arr.filter((val)=>{return val != rem});
 };
-removeFromArray(["a","b","c","d","e","f","g","h","i","j"],"a","b","c");
+removeFromArray(["a","b","c","d","e","f","g","h","i","j"]);
 // Do not edit below this line
 module.exports = removeFromArray;
