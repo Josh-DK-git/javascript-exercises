@@ -19,7 +19,7 @@ const leapYears = function(year) {
 	{
 		return true;
 	}
-	else if(yearSwi1==true)
+	else if(yearSwi1==true && year%100!=0)
 	{
 		return true;
 	}
