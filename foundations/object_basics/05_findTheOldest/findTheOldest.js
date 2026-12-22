@@ -1,3 +1,5 @@
+//COMPLETED
+
 const findTheOldest = function(obj) 
 {
 	return obj.reduce((a,b)=>
@@ -58,6 +60,6 @@ let people=
 //findTheOldest(people);
 //findTheOldest(people);
 //yearOfBirth yearOfDeath
-console.log(findTheOldest(people));
+//console.log(findTheOldest(people));
 // Do not edit below this line
 module.exports = findTheOldest;
