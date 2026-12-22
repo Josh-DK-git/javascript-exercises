@@ -1,5 +1,5 @@
 //Checked
-
+//Passed
 const getTheTitles = require('./getTheTitles')
 
 describe('getTheTitles', () => {
