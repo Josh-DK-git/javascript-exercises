@@ -40,6 +40,6 @@ const removeFromArray = function()
 	}
 	//return arr.filter((val)=>{return val != rem});
 };
-removeFromArray(["a","b","c","d","e","f","g","h","i","j"]);
+//removeFromArray(["a","b","c","d","e","f","g","h","i","j"]);
 // Do not edit below this line
 module.exports = removeFromArray;
