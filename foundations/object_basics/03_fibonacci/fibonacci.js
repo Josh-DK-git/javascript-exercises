@@ -19,7 +19,7 @@ const fibonacci = function(member) {
 	}
 	else
 	{
-		console.log("Sorry please enter a number grater than 0");
+		return "OOPS";
 	}
 };
 //console.log(fibonacci());
