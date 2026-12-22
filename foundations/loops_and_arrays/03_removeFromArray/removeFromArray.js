@@ -1,3 +1,5 @@
+//COMPLETED
+
 const removeFromArray = function() 
 {
 	//undefined arguments
