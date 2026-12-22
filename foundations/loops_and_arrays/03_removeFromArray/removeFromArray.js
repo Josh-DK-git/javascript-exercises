@@ -8,10 +8,15 @@ const removeFromArray = function()
 		'3':{},
 			etc...
 	*/
-	let baseArray=arguments;
+	let baseArray=new Array();
+	for(let data in arguments)
+	{
+		baseArray[data]=arguments[data];
+	}
 	let array=baseArray[0];
 	let remove=new Array();
-	console.log(baseArray+" Base array");
+	console.log(baseArray+" baseArray");
+	console.log(array+" array");
 	if(arguments>0)
 	{
 		baseArray=baseArray.shift();
