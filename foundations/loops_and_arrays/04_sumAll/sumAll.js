@@ -4,11 +4,15 @@ const sumAll = function(a,b) {
 	{
 		return "ERROR"
 	}
-	if(typeof a != "number" || b!="number")
+	if(b<0)
 	{
 		return "ERROR"
 	}
-	if(a%1!=a || b%1!=b)
+	if(typeof a != "number" || typeof b !="number")
+	{
+		return "ERROR"
+	}
+	if(a%1!=0 || b%1!=0)
 	{
 		return "ERROR"
 	}
@@ -28,6 +32,6 @@ const sumAll = function(a,b) {
 	}
 	return sum;
 };
-console.log(sumAll(2.5));
+
 // Do not edit below this line
 module.exports = sumAll;
