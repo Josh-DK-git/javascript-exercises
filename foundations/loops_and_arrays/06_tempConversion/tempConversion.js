@@ -8,7 +8,7 @@ const convertToCelsius = function(a)
 const convertToFahrenheit = function(a) 
 {
 	let ratio=9/5;
-	return Math.round((a + 32)*ratio*10)/10;
+	return Math.round((a*ratio+32)*10)/10;
 };
 console.log(convertToFahrenheit(32));
 //Because we are human, we want the result temperature to be rounded to one decimal 
