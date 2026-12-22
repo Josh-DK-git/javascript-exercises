@@ -4,7 +4,7 @@ const findTheOldest = function(obj)
 	{
 		const current=()=>
 		{
-			if(!a.yearOfDeath)	
+			if(a.yearOfDeath==undefined)	
 			{
 				let death=new Date().getFullYear();
 				let age=death-a.yearOfBirth;
@@ -14,7 +14,7 @@ const findTheOldest = function(obj)
 		};
 		const next=()=>
 		{
-			if(!b.yearOfDeath)
+			if(b.yearOfDeath==undefined)
 			{
 				let death=new Date().getFullYear();
 				let age=death-b.yearOfBirth;
@@ -37,7 +37,7 @@ let people=
 [
 	{
 		name:"Joshua",
-		yearOfBirth:2000,
+		yearOfBirth:1900,
 		
 	},
 	{
@@ -58,6 +58,6 @@ let people=
 //findTheOldest(people);
 //findTheOldest(people);
 //yearOfBirth yearOfDeath
-//console.log(findTheOldest(people));
+console.log(findTheOldest(people));
 // Do not edit below this line
 module.exports = findTheOldest;
