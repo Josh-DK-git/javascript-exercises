@@ -15,11 +15,12 @@ const removeFromArray = function()
 	}
 	let array=baseArray[0];
 	let remove=new Array();
-	console.log(baseArray+" baseArray");
-	console.log(array+" array");
-	if(arguments>0)
+	//console.log(baseArray);
+	//console.log(array+" array");
+	if(arguments.length>0)
 	{
-		baseArray=baseArray.shift();
+		baseArray.shift();
+		//console.log(baseArray);
 	}
 	if(baseArray>1)
 	{
@@ -28,7 +29,7 @@ const removeFromArray = function()
 		{
 			remove[i]=baseArray[i];
 		}
-		
+		//
 		let data= array.filter((val)=>
 		{
 			!remove.includes(val)
