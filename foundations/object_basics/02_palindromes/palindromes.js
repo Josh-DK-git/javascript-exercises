@@ -1,17 +1,31 @@
-let data="ollllo ollllo";
-const palindromes = function (string)
+let data="A car, a man, a maraca";
+const palindromes = function ()
 {
-	let array=string.split("");
-	let reversed=new String();
-	for(let i=array.length-1;i>=0;i--)
+	let string=arguments[0];
+	let editedStr=string.toLowerCase();
+	let arrayStr=editedStr.split("");
+	let punct=["!",",",".","?",":",":"," "];
+	let arrayStrEdit=arrayStr.filter((val)=>!punct.includes(val));
+	let reversedStr=new String();
+	string=new String();
+	let b=0;
+	for(let i=arrayStrEdit.length-1;i>=0;i--)
 	{
-		reversed+=array[i];
+		reversedStr+=arrayStrEdit[i];
+		string+=arrayStrEdit[b];
+		b++;
 	}
-	if(string==reversed)
+	console.log(string);
+	console.log(reversedStr);
+	if(string===reversedStr)
+	{
 		return true;
+	}
 	else
+	{
 		return false;
+	}
 };
-//console.log(palindromes(data));
+console.log(palindromes(data));
 // Do not edit below this line
 module.exports = palindromes;
