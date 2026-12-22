@@ -24,7 +24,7 @@ const removeFromArray = function()
 		//console.log(baseArray);
 	}
 	//console.log(baseArray.length);
-	if(baseArray.length>1)
+	if(baseArray.length>=1)
 	{
 		//console.log("Testing");
 		//
@@ -40,6 +40,6 @@ const removeFromArray = function()
 	}
 	//return arr.filter((val)=>{return val != rem});
 };
-//removeFromArray(["a","b","c","d","e","f","g","h","i","j"]);
+console.log(removeFromArray(["a","b","c","d","e","f","g","h","i","j"],"a"));
 // Do not edit below this line
 module.exports = removeFromArray;
