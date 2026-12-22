@@ -22,19 +22,13 @@ const removeFromArray = function()
 		baseArray.shift();
 		//console.log(baseArray);
 	}
-	if(baseArray>1)
+	if(baseArray.length>1)
 	{
-		console.log("Testing");
-		for(let i=0;i<baseArray.length;i++)
-		{
-			remove[i]=baseArray[i];
-		}
+		//console.log("Testing");
 		//
-		let data= array.filter((val)=>
-		{
-			!remove.includes(val)
-		});
-		console.log(data);
+		//console.log(baseArray);
+		//console.log(array);
+		return array.filter((val)=>!baseArray.includes(val));
 	}
 	else
 	{
