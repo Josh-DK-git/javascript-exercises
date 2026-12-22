@@ -1,3 +1,5 @@
+//COMPLETED
+
 let data="A car, a man, a maraca";
 const palindromes = function ()
 {
@@ -26,6 +28,6 @@ const palindromes = function ()
 		return false;
 	}
 };
-console.log(palindromes(data));
+//console.log(palindromes(data));
 // Do not edit below this line
 module.exports = palindromes;
