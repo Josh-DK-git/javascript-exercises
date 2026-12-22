@@ -11,6 +11,10 @@ const repeatString = function(str,num)
 		{
 			fullstr=fullstr.concat(str);
 		}
+		if(num==0)
+		{
+			fullstr="";
+		}
 	}
 	return fullstr;
 };
